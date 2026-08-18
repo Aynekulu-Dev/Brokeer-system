@@ -1,0 +1,11 @@
+node_modules/
+dist/
+.next/
+uploads/
+.env
+.env.local
+*.log
+drizzle/
+
+# ReCode local database
+.recode
